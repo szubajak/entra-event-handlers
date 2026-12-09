@@ -3,7 +3,7 @@
 
 |||
 |:---|:---|
-| Generated on: | 12/09/2026 - 12:23:04 |
+| Generated on: | 12/09/2026 - 12:32:51 |
 | Parser: | MultiReport (10x Cobertura) |
 | Assemblies: | 8 |
 | Classes: | 102 |
